@@ -22,10 +22,11 @@ modding, and plenty of dotfiles
 
 nox@wired:~$ cat now.txt
 - maintaining   opencode-gui, my OpenChamber fork (desktop GUI for OpenCode)
-- building      esp32-procon-bridge (Rust + ESP32), WE-Grab, Voxel-Engine (C++)
+- building      esp32-procon-bridge (Rust + ESP32), Voxel-Engine (C++), space-sniffer
 - agents        godot-dev-agents, roblox-studio-dev-agents (OpenCode)
-- contributing  horizon (Minecraft in Rust), SpoTUI
-- ricing        system24-reze (Discord), space-sniffer, Dot-Files
+- contributing  horizon (Minecraft in Rust)
+- ricing        WE-Grab (pulls my Wallpaper Engine backgrounds as stills/clips),
+                system24-reze (my Discord theme), SpoTUI (my Spotify theme)
 - ask me about  Rust, controllers & HID, Windows internals, game modding, agents
 ```
 
