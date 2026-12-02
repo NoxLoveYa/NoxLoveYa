@@ -15,14 +15,16 @@ nox@wired:~$ whoami
 nox - final-year student @ ETNA, dev @ Rivrs Studio, France
 
 nox@wired:~$ cat focus.txt
-game engines & graphics (OpenGL, SFML, Godot), game modding,
-low-level C/C++ and systems work, bots & web tooling,
-and plenty of dotfiles
+game engines & graphics (OpenGL, SFML, Godot, voxels), Rust tooling,
+low-level C/C++ and systems work (HID, Bluetooth, Windows internals),
+AI agent workflows for game dev, modding, and plenty of dotfiles
 
 nox@wired:~$ cat now.txt
-- contributing  skate-3-rust-engine (Rust + Bevy), opencode-gui, SpoTUI, openmouse
-- tinkering     Dynamac-Island (Swift), Dot-Files, FihSpot
-- ask me about Bevy modding, Fabric mods, Windows internals, HID, demo analysis
+- building      esp32-procon-bridge (Rust + ESP32), WE-Grab, Voxel-Engine (C++)
+- agents        godot-dev-agents, roblox-studio-dev-agents (OpenCode)
+- contributing  horizon (Minecraft in Rust), opencode-gui, SpoTUI
+- ricing        system24-reze (Discord), space-sniffer, Dot-Files
+- ask me about  Rust, controllers & HID, Windows internals, game modding, agents
 ```
 
 ## // stack
