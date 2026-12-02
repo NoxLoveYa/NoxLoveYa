@@ -3,7 +3,7 @@
 <img src="assets/banner.svg?v=6" alt="nox" width="700" />
 
 <a href="https://github.com/NoxLoveYa">
-  <img src="https://readme-typing-svg.demolab.com?font=VT323&size=24&duration=2800&pause=900&color=C9B8FF&center=true&vCenter=true&width=560&lines=%3E+hi%2C+i'm+Nox;final-year+%40+ETNA;dev+%40+Rivrs+Studio;Rust+tools+%26+ESP32+controller+bridges;AI+agents+for+Godot+%26+Roblox+dev;open-source%3A+horizon%2C+opencode-gui%2C+SpoTUI" alt="typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=VT323&size=24&duration=2800&pause=900&color=C9B8FF&center=true&vCenter=true&width=560&lines=%3E+hi%2C+i'm+Nox;final-year+%40+ETNA;dev+%40+Rivrs+Studio;Rust+tools+%26+ESP32+controller+bridges;maintaining+opencode-gui%2C+my+OpenChamber+fork;AI+agents+for+Godot+%26+Roblox+dev;open-source%3A+horizon%2C+SpoTUI" alt="typing intro" />
 </a>
 
 </div>
@@ -17,15 +17,26 @@ nox - final-year student @ ETNA, dev @ Rivrs Studio, France
 nox@wired:~$ cat focus.txt
 game engines & graphics (OpenGL, SFML, Godot, voxels), Rust tooling,
 low-level C/C++ and systems work (HID, Bluetooth, Windows internals),
-AI agent workflows for game dev, modding, and plenty of dotfiles
+agentic dev tools (opencode-gui) and agent workflows for game dev,
+modding, and plenty of dotfiles
 
 nox@wired:~$ cat now.txt
+- maintaining   opencode-gui, my OpenChamber fork (desktop GUI for OpenCode)
 - building      esp32-procon-bridge (Rust + ESP32), WE-Grab, Voxel-Engine (C++)
 - agents        godot-dev-agents, roblox-studio-dev-agents (OpenCode)
-- contributing  horizon (Minecraft in Rust), opencode-gui, SpoTUI
+- contributing  horizon (Minecraft in Rust), SpoTUI
 - ricing        system24-reze (Discord), space-sniffer, Dot-Files
 - ask me about  Rust, controllers & HID, Windows internals, game modding, agents
 ```
+
+## // featured
+
+**[opencode-gui](https://github.com/NoxLoveYa/opencode-gui)**: my fork of [OpenChamber](https://github.com/openchamber/openchamber), the desktop and web GUI for the OpenCode agent. It stays synced with upstream and adds:
+
+- Mica / Acrylic window material with a backdrop opacity slider
+- multiple Claude Code accounts with switching, limit failover and an extra-usage guard
+- a per-device sound system with event sounds and reminders
+- Opencode-GUI palettes ported as built-in themes, flat sidebar rows with inline status
 
 ## // stack
 
