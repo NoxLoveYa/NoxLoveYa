@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg?v=5" alt="nox" width="700" />
+<img src="assets/banner.svg?v=6" alt="nox" width="700" />
 
 <a href="https://github.com/NoxLoveYa">
   <img src="https://readme-typing-svg.demolab.com?font=VT323&size=24&duration=2800&pause=900&color=C9B8FF&center=true&vCenter=true&width=560&lines=%3E+hi%2C+i'm+Nox;final-year+%40+ETNA;dev+%40+Rivrs+Studio;Rust+tools+%26+ESP32+controller+bridges;AI+agents+for+Godot+%26+Roblox+dev;open-source%3A+horizon%2C+opencode-gui%2C+SpoTUI" alt="typing intro" />

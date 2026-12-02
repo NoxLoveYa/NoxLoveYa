@@ -68,10 +68,7 @@
     <path d="M280 34 H676 M280 216 H676"/>
     <path d="M676 26 V42 M676 208 V224"/>
   </g>
-  <g font-family="ui-monospace,Consolas,Menlo,monospace" font-size="9.5" fill="#9b7fc4" letter-spacing="1.5">
-    <text x="334" y="28">NOX.SYS ◆ BUILD 26.12</text>
-    <text x="674" y="28" text-anchor="end">FR // ONLINE</text>
-  </g>
+
 
   <!-- glow + lettering -->
   <use href="#o-word" fill="#e5b8ff" opacity=".35" filter="url(#o-glow)"/>
