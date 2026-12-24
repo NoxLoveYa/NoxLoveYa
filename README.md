@@ -26,13 +26,13 @@ AI agents for coding, Blender and game dev, modding, and plenty of dotfiles
 nox@wired:~$ cat now.txt
 - shipping      led-setter 1.1 (RGB keyboard lighting, Rust)
 - maintaining   opencode-gui, my OpenChamber fork (desktop GUI for OpenCode)
-- agents        blender-dev-agents, godot-dev-agents, roblox-studio-dev-agents
+- agents        blender-dev-agents, godot-dev-agents, roblox-studio-dev-agents,
+                art-style-skills, blender-bench (compares models on Blender builds)
+- graphics      fluid-fabric (WebGPU fluids on cloth), cycles-deflicker (Blender)
 - building      desktop-but-better (Windows top bar + dock), native-ui-kit (Rust + Slint),
                 esp32-procon-bridge (PlayStation-style pad on Switch 2)
 - build tools   machine-queue (builds and tests across machines), machine-monitor
 - contributing  opencode-agents, voxa (voice dictation)
-- ricing        WE-Grab (Wallpaper Engine stills/clips), system24-reze (Discord),
-                SpoTUI (Spotify)
 - ask me about  Rust, controllers & HID, Windows internals, game modding, agents
 ```
 
@@ -45,7 +45,7 @@ nox@wired:~$ cat now.txt
 - multiple Claude Code accounts with switching, limit failover and an extra-usage guard
 - a per-device sound system with event sounds and reminders
 - Opencode-GUI palettes ported as built-in themes, flat sidebar rows with inline status
-- working sessions that stay visible under a collapsed project
+- working and unread sessions that stay visible under a collapsed project
 
 **Agent packs for OpenCode**: [blender-dev-agents](https://github.com/NoxLoveYa/blender-dev-agents) teaches Blender or builds in it, in any style. [godot-dev-agents](https://github.com/NoxLoveYa/godot-dev-agents) and [roblox-studio-dev-agents](https://github.com/NoxLoveYa/roblox-studio-dev-agents) split game work between specialists and hand their 3D models to it.
 
@@ -71,6 +71,7 @@ nox@wired:~$ cat now.txt
 ![HTML/CSS](https://img.shields.io/badge/HTML%2FCSS-3a1a5c?style=flat-square&logo=html5&logoColor=e5b8ff)
 
 ![OpenGL](https://img.shields.io/badge/OpenGL-6b1a30?style=flat-square&logo=opengl&logoColor=ffb3c1)
+![WebGPU](https://img.shields.io/badge/WebGPU-6b1a30?style=flat-square&logo=webgpu&logoColor=ffb3c1)
 ![SFML](https://img.shields.io/badge/SFML-6b1a30?style=flat-square)
 ![Godot](https://img.shields.io/badge/Godot-6b1a30?style=flat-square&logo=godotengine&logoColor=ffb3c1)
 ![Blender](https://img.shields.io/badge/Blender-6b1a30?style=flat-square&logo=blender&logoColor=ffb3c1)
