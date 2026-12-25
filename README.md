@@ -24,10 +24,10 @@ low-level C/C++ and systems work (HID, Bluetooth, Windows internals),
 AI agents for coding, Blender and game dev, modding, and plenty of dotfiles
 
 nox@wired:~$ cat now.txt
-- shipping      led-setter 1.1 (RGB keyboard lighting, Rust)
+- shipping      led-setter 1.1 (RGB keyboard lighting), glyph 0.1 (video as characters)
 - maintaining   opencode-gui, my OpenChamber fork (desktop GUI for OpenCode)
 - agents        blender-dev-agents, godot-dev-agents, roblox-studio-dev-agents,
-                art-style-skills, blender-bench (compares models on Blender builds)
+                art-style-skills, audio-style-skills, blender-bench (compares models)
 - graphics      fluid-fabric (WebGPU fluids on cloth), cycles-deflicker (Blender)
 - building      desktop-but-better (Windows top bar + dock), native-ui-kit (Rust + Slint),
                 esp32-procon-bridge (PlayStation-style pad on Switch 2)
