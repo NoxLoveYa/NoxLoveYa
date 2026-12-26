@@ -6,7 +6,7 @@
 </picture>
 
 <a href="https://github.com/NoxLoveYa">
-  <img src="https://readme-typing-svg.demolab.com?font=VT323&size=24&duration=2800&pause=900&color=C9B8FF&center=true&vCenter=true&width=560&lines=%3E+hi%2C+i'm+Nox;final-year+%40+ETNA;dev+%40+Rivrs+Studio;led-setter%3A+RGB+keyboard+lighting+in+Rust;native+Windows+apps%2C+no+webview;maintaining+opencode-gui%2C+my+OpenChamber+fork;AI+agents+for+Blender%2C+Godot+%26+Roblox" alt="typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=VT323&size=24&duration=2800&pause=900&color=C9B8FF&center=true&vCenter=true&width=560&lines=%3E+hi%2C+i'm+Nox;final-year+%40+ETNA;dev+%40+Rivrs+Studio;Lampkey%3A+RGB+keyboard+lighting+in+Rust;native+Windows+apps%2C+no+webview;maintaining+opencode-gui%2C+my+OpenChamber+fork;AI+agents+for+Blender%2C+Godot+%26+Roblox" alt="typing intro" />
 </a>
 
 </div>
@@ -24,10 +24,10 @@ low-level C/C++ and systems work (HID, Bluetooth, Windows internals),
 AI agents for coding, Blender and game dev, modding, and plenty of dotfiles
 
 nox@wired:~$ cat now.txt
-- shipping      led-setter 1.1 (RGB keyboard lighting), glyph 0.1 (video as characters)
+- shipping      lampkey 1.2 (RGB keyboard lighting), glyph 0.1 (video as characters)
 - maintaining   opencode-gui, my OpenChamber fork (desktop GUI for OpenCode)
 - agents        blender-dev-agents, godot-dev-agents, roblox-studio-dev-agents,
-                art-style-skills, audio-style-skills, blender-bench (compares models)
+                art-, audio- and writing-style-skills, blender-bench (compares models)
 - graphics      fluid-fabric (WebGPU fluids on cloth), cycles-deflicker (Blender)
 - building      desktop-but-better (Windows top bar + dock), native-ui-kit (Rust + Slint),
                 esp32-procon-bridge (PlayStation-style pad on Switch 2)
@@ -38,7 +38,7 @@ nox@wired:~$ cat now.txt
 
 ## // featured
 
-**[led-setter](https://github.com/NoxLoveYa/led-setter)**: a small Windows tray app that sets the colour of each key on a Wooting keyboard. 76 effects, 217 presets, layers, and colour correction for tinted switches. [Try the effects in your browser](https://noxloveya.github.io/led-setter/).
+**[Lampkey](https://github.com/NoxLoveYa/lampkey)**: a small Windows tray app that sets the colour of each key on a Wooting keyboard. 76 effects, 217 presets, layers, and colour correction for tinted switches. [Try the effects in your browser](https://noxloveya.github.io/lampkey/).
 
 **[opencode-gui](https://github.com/NoxLoveYa/opencode-gui)**: my fork of [OpenChamber](https://github.com/openchamber/openchamber), the desktop and web GUI for the OpenCode agent. It stays synced with upstream and adds:
 
