@@ -30,7 +30,7 @@ nox@wired:~$ cat now.txt
                 art-, audio- and writing-style-skills, blender-bench (compares models)
 - graphics      fluid-fabric (WebGPU fluids on cloth), cycles-deflicker (Blender)
 - building      desktop-but-better (Windows top bar + dock), native-ui-kit (Rust + Slint),
-                esp32-procon-bridge (PlayStation-style pad on Switch 2)
+                blood-ui-kit (same, in Blood), esp32-procon-bridge (PS pad on Switch 2)
 - build tools   machine-queue (builds and tests across machines), machine-monitor
 - contributing  opencode-agents, voxa (voice dictation)
 - ask me about  Rust, controllers & HID, Windows internals, game modding, agents
