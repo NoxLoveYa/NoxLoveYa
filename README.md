@@ -26,7 +26,7 @@ AI agents for coding, Blender and game dev, modding, and plenty of dotfiles
 nox@wired:~$ cat now.txt
 - shipping      lampkey 1.2 (RGB keyboard lighting), glyph 0.1 (video as characters)
 - maintaining   opencode-gui, my OpenChamber fork (desktop GUI for OpenCode)
-- agents        blender-dev-agents, godot-dev-agents, roblox-studio-dev-agents,
+- agents        blender-skills, godot-dev-agents, roblox-studio-dev-agents,
                 art-, audio- and writing-style-skills, blender-bench (compares models)
 - graphics      fluid-fabric (WebGPU fluids on cloth), cycles-deflicker (Blender)
 - building      desktop-but-better (Windows top bar + dock), native-ui-kit (Rust + Slint),
@@ -47,7 +47,7 @@ nox@wired:~$ cat now.txt
 - Opencode-GUI palettes ported as built-in themes, flat sidebar rows with inline status
 - working and unread sessions that stay visible under a collapsed project
 
-**Agent packs for OpenCode**: [blender-dev-agents](https://github.com/NoxLoveYa/blender-dev-agents) teaches Blender or builds in it, in any style. [godot-dev-agents](https://github.com/NoxLoveYa/godot-dev-agents) and [roblox-studio-dev-agents](https://github.com/NoxLoveYa/roblox-studio-dev-agents) split game work between specialists and hand their 3D models to it.
+**Agent packs for OpenCode**: [blender-skills](https://github.com/NoxLoveYa/blender-skills) teaches Blender or builds in it, in any style. [godot-dev-agents](https://github.com/NoxLoveYa/godot-dev-agents) and [roblox-studio-dev-agents](https://github.com/NoxLoveYa/roblox-studio-dev-agents) split game work between specialists.
 
 ## // stack
 
