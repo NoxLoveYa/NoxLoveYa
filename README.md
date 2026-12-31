@@ -42,9 +42,9 @@ nox@wired:~$ cat now.txt
 
 **[opencode-gui](https://github.com/NoxLoveYa/opencode-gui)**: my fork of [OpenChamber](https://github.com/openchamber/openchamber), the desktop and web GUI for the OpenCode agent. It stays synced with upstream and adds:
 
+- an optional 3D character beside the chat that tells you what the agent is doing
 - multiple Claude Code accounts with switching, limit failover and an extra-usage guard
 - a per-device sound system with event sounds and reminders
-- Opencode-GUI palettes ported as built-in themes, flat sidebar rows with inline status
 - working and unread sessions that stay visible under a collapsed project
 
 **Agent packs for OpenCode**: [blender-skills](https://github.com/NoxLoveYa/blender-skills) teaches Blender or builds in it, in any style. [godot-dev-agents](https://github.com/NoxLoveYa/godot-dev-agents) and [roblox-studio-dev-agents](https://github.com/NoxLoveYa/roblox-studio-dev-agents) split game work between specialists.
